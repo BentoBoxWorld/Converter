@@ -1,0 +1,14 @@
+###########################################################################################
+# Ceci est un fichier YML. Fais attention en le modifiant. Vérifie tes modifications      #
+# dans un validateur YAML comme celui de http://yaml-online-parser.appspot.com            #
+###########################################################################################
+
+a2b:
+  commands:
+    admin:
+      help:
+        parameters: ""
+        description: "commande admin"
+      convert:
+        parameters: ""
+        description: "lance la conversion d'ASkyBlock vers BSkyBlock"
