@@ -1,6 +1,6 @@
 ###########################################################################################
-# This is a YML file. Be careful when editing. Check your edits in a YAML checker like    #
-# the one at http://yaml-online-parser.appspot.com                                        #
+# Ceci est un fichier YML. Fais attention en le modifiant. Vérifie tes modifications      #
+# dans un validateur YAML comme celui de http://yaml-online-parser.appspot.com            #
 ###########################################################################################
 
 a2b:
@@ -11,4 +11,4 @@ a2b:
         description: "commande admin"
       convert:
         parameters: ""
-        description: "commence la conversion d'ASkyBlock vers BSkyBlock"
+        description: "lance la conversion d'ASkyBlock vers BSkyBlock"
